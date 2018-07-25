@@ -9,10 +9,6 @@ __App Download link:__<br />
 https://github.com/haimeh/finFindR/releases
 <br /><br />
 
-## Features In Progress
-- Saving key information directly to jpeg metadata
-- k-d tree search for faster matching 
-
 ## Overall Process
 
 Raw images collected in the field are prepped for cataloging in two steps.

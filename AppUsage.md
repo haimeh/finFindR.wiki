@@ -2,128 +2,28 @@
 
 Launch the app with the icon placed on your home screen by the installer. You will be presented with the home screen:
 ![alt text](procImg/appScreen.PNG) <br />
-Looking on the Left hand side you will se the control panel.
+Looking on the Left hand side you will see the control panel.
 Depending on the process needed, there are 4 different input types to chose from:<br />
-__Rdata:__ Loads a previously saved catalogue<br />
-__Image:__ Begins processing a new catalogue from a directory of cropped images<br />
-__Field:__ Preprocesses raw field images by cropping<br />
-__Label:__ Labels processed images via csv (generated in finBase)<br />
+- [Rdata:](https://github.com/haimeh/finFindR/wiki/Rdata) Loads a previously saved catalogue<br />
+- [Image:](https://github.com/haimeh/finFindR/wiki/Image) Begins processing a new catalogue from a directory of cropped images<br />
+- [Field:](https://github.com/haimeh/finFindR/wiki/AppUsage) Preprocesses raw field images by cropping<br />
+- [Label:](https://github.com/haimeh/finFindR/wiki/Label) Labels processed images via csv (generated in finBase)<br />
 <br />
-We will walk through a hypothetical season to demonstrate these functionalities.
-
-# Field
-## Preprocessing Raw Field Images
-
-By selecting Field as the Input Type you will be presented with the folowing panel:
-![alt text](procImg/croppingMode.PNG) <br />
-The __Crop__ button begins the process and iterates through all images in the location typed into in the __Query Directory__ box. A progress bar will appear in the lower right.
-The app also iterates through sub directories within the Query Directory if any are present.<br />
-As each image is processed, the crops are saved in a new directory which duplicates the the structure of the Query Directory.<br />
-The Query Directory is "12_09_14" in the following diagram.
-finFindR creates a new directory "12_09_14_finFindR-Crops" where the crops are saved.
-Note how the names and structure of the directory are preserved.<br />
-The image names are also preserved but with the addition of a "_1.jpg" or "_2.jpg". These additions indicate the number of fins found in the image. For most images in the below example, there was only 1 fin with a few exceptions where there were two or none.
+There are also two features important to saving the session in Rdata:<br />
+- [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) 
+- [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) 
 <br />
-```bash
-├───12_09_14
-│   ├───S1_07-13-15
-│   │   └───101EOS1D
-│   │           S1 S1 006.JPG
-│   │           S1 S1 007.JPG
-│   │           S1 S1 008.JPG
-│   │           S1 S1 009.JPG
-│   │           S1 S1 010.JPG
-│   │
-│   ├───S2_07-14-15
-│   │   ├───106CANON
-│   │   │       S2 S6 092.JPG
-│   │   │       S2 S6 093.JPG
-│   │   │       S2 S6 094.JPG
-│   │   │       S2 S6 095.JPG
-│   │   │
-│   │   └───107CANON
-│   │           S2 S7 105.JPG
-│   │           S2 S7 106.JPG
-│   │           S2 S7 107.JPG
-│   │           S2 S7 108.JPG
-│   │
-│   └───S3_07-15-15
-│       └───101EOS1D
-│               S3 S1 001.JPG
-│               S3 S1 002.JPG
-│               S3 S1 003.JPG
-│               S3 S1 004.JPG
-│               S3 S1 005.JPG
-│
-└───12_09_14_finFindR-Crops
-    ├───S1_07-13-15
-    │   └───101EOS1D
-    │           S1 S1 006_1.jpg
-    │           S1 S1 007_1.jpg
-    │           S1 S1 008_1.jpg
-    │           S1 S1 009_1.jpg
-    │           S1 S1 010_1.jpg
-    │           S1 S1 010_2.jpg
-    │
-    ├───S2_07-14-15
-    │   ├───106CANON
-    │   │       S2 S6 095_1.jpg
-    │   │
-    │   └───107CANON
-    │           S2 S7 105_1.jpg
-    │           S2 S7 106_1.jpg
-    │           S2 S7 107_1.jpg
-    │           S2 S7 108_1.jpg
-    │
-    └───S3_07-15-15
-        └───101EOS1D
-                S3 S1 002_1.jpg
-                S3 S1 002_2.jpg
-                S3 S1 003_1.jpg
-                S3 S1 003_2.jpg
-                S3 S1 004_1.jpg
-                S3 S1 005_1.jpg
-```
-
-Field mode also offers the ability to change the sensitivity via the __Threshold:__ slider bar. If the app is cropping too many false positives, you can increase the threshold and if the app is missing fins, you can decrease the threshold.<br />
-There is also the option to crop tightly around the fin or to include any visible body via the __CropType__ buttons.
-
-# Image
-## Cataloguing New Images
-By selecting Image as the Input Type you will be presented the __Trace__ button which begins the cataloging process.<br />
-In the __Query Directory__ box, provide a path containing some cropped images; such as "12_09_14_finFindR-Crops\S1_07-13-15\101EOS1D" from the above example.
-When you begin, a progress bar will appear in the lower right.<br />
-When complete we can save via the __Save Session Rdata__ button in the top left.<br />
-This will add a file named __finFindR.Rdata__ as bellow. A popup will indicate when the save is complete.
-<br />
-```bash
-└───12_09_14_finFindR-Crops
-    ├───S1_07-13-15
-    │   └───101EOS1D
-    │           S1 S1 006_1.jpg
-    │           S1 S1 007_1.jpg
-    │           S1 S1 008_1.jpg
-    │           S1 S1 009_1.jpg
-    │           S1 S1 010_1.jpg
-    │           S1 S1 010_2.jpg
-    │           finFindR.Rdata
-```
-
-# Rdata
-## Loading Previously Catalogued Images
-By selecting Rdata as the Input Type you will be presented the __Load Rdata__ button which loads in a previously saved catalogue.<br />
-In the __Query Directory__ box, provide a path containing a finFindR.Rdata save file; such as "12_09_14_finFindR-Crops\S1_07-13-15\101EOS1D" from the above example.
-<br /><br />
-The Rdata files are also used in the __Reference Image Directory__ box by providing a path containing a finFindR.Rdata save file. The reference directory will also iterate through all sub directories, unlike the Query directory, to find finFindR.Rdata files, so by providing the root directory like "12_09_14_finFindR-Crops\", the app will load in all Rdata from the sub directories.
 
 # Comparing Fins
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the query directory against all individuals in the Reference directory. A progress bar will appear in the lower right corner.<br />
 When this process is complete, a table is shown below the two windows where fins can be displayed:<br />
+Cells from the table are clicked to show the pair of images.<br />
 ![alt text](procImg/matchTable.PNG) <br />
 Each row represents an individual image from the Query directory.<br />
-Each column representes a potential match from the Reference directory, ordered by proximity of match from left to right.<br />
-Cells from the table can be clicked to show the pair of images.<br />
+Each column representes a potential match from the Reference directory, ordered by proximity of match from left to right.
+<br /><br />
+
 The __Rank__ selection, lets you chose how many potential matches you want to see in the table. This will also be the number of columns saved in csv generated from the __Download__ button at the bottom of the table.<br />
 The table offers 3 ways the data can be viewed.<br />
 First there is the __DistanceTab__ which is the metric generated by the neural network for grouping individuals. Smaller numbers indicate better (closer) matches.<br />
@@ -153,63 +53,3 @@ The __Trace__ checkbox shows or hides the region of interest the network is usin
 By clicking the __Fix__ button, you can click the tip of the fin and the bottom of the trailing edge to redirect the networks attention.<br />
 __Remove__ removes the image from the session data.<br /><br />
 __Dont forget to Save if you want the Rdata file to remember the changes you make to the session data__
-
-# Label
-## Assigns id to image from csv
-By selecting Label as the Input Type you will be presented with a browser button which lets you select a csv:<br />
-![alt text](procImg/labelMode.PNG) <br />
-If you already have assigned id's to images from another source, finFindR can be made to use these labels via a csv. This csv file must contain at least two columns:<br />
-  Image: The name of the image file, such as fin.JPG<br />
-  CatalogID: The desired id to be associated with the Image<br />
-<br />
-You can also remove fins from the session by omiting them from the csv and selecting __Remove Image if not Included in CSV__<br /><br />
-
-## Concatenate Reference Data
-Providing the path to the root for all the directories containing finFindR.Rdata files to the __Reference Image Directory__ box. For the previous examples the root directory would be "12_09_14_finFindR-Crops\"
-<br />
-Press the __Concatenate Reference Data__ in the upper left and a popup will indicate when the finFindR.Rdata files have been successfuly combined and saved in the directory specified:<br />
-```bash
-└───12_09_14_finFindR-Crops
-    │
-    ├───finFindR.Rdata
-    │
-    ├───S1_07-13-15
-    │   └───101EOS1D
-    │           S1 S1 006_1.jpg
-    │           S1 S1 007_1.jpg
-    │           S1 S1 008_1.jpg
-    │           S1 S1 009_1.jpg
-    │           S1 S1 010_1.jpg
-    │           S1 S1 010_2.jpg
-    │           finFindR.Rdata
-    │
-    └───S3_07-15-15
-        └───101EOS1D
-                S3 S1 002_1.jpg
-                S3 S1 002_2.jpg
-                S3 S1 003_1.jpg
-                S3 S1 003_2.jpg
-                S3 S1 004_1.jpg
-                S3 S1 005_1.jpg
-                finFindR.Rdata
-```
-<br />
-Now create a new directory to hold the images and the newly created finFindR.Rdata file.
-<br />
-
-```bash
-└───12_09_14_NewCatalogue
-        S3 S1 002_1.jpg
-        S3 S1 002_2.jpg
-        S3 S1 003_1.jpg
-        S3 S1 003_2.jpg
-        S3 S1 004_1.jpg
-        S3 S1 005_1.jpg
-        S1 S1 006_1.jpg
-        S1 S1 007_1.jpg
-        S1 S1 008_1.jpg
-        S1 S1 009_1.jpg
-        S1 S1 010_1.jpg
-        S1 S1 010_2.jpg
-        finFindR.Rdata
-```

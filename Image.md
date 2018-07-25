@@ -1,0 +1,21 @@
+
+# Image
+## Cataloguing New Images
+By selecting Image as the Input Type you will be presented the __Trace__ button which begins the cataloging process.<br />
+In the __Query Directory__ box, provide a path containing some cropped images; such as "12_09_14_finFindR-Crops\S1_07-13-15\101EOS1D" from the above example.
+When you begin, a progress bar will appear in the lower right.<br />
+When complete we can save via the __Save Session Rdata__ button in the top left.<br />
+This will add a file named __finFindR.Rdata__ as bellow. A popup will indicate when the save is complete.
+<br />
+```bash
+└───12_09_14_finFindR-Crops
+    ├───S1_07-13-15
+    │   └───101EOS1D
+    │           S1 S1 006_1.jpg
+    │           S1 S1 007_1.jpg
+    │           S1 S1 008_1.jpg
+    │           S1 S1 009_1.jpg
+    │           S1 S1 010_1.jpg
+    │           S1 S1 010_2.jpg
+    │           finFindR.Rdata
+```
