@@ -6,7 +6,7 @@ Looking on the Left hand side you will see the control panel.
 Depending on the process needed, there are 4 different input types to chose from:<br />
 - [Rdata:](https://github.com/haimeh/finFindR/wiki/Rdata) Loads a previously saved catalogue<br />
 - [Image:](https://github.com/haimeh/finFindR/wiki/Image) Begins processing a new catalogue from a directory of cropped images<br />
-- [Field:](https://github.com/haimeh/finFindR/wiki/AppUsage) Preprocesses raw field images by cropping<br />
+- [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Labels processed images via csv (generated in finBase)<br />
 <br />
 There are also two features important to saving the session in Rdata:<br />
