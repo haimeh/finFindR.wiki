@@ -1,7 +1,7 @@
 ## Getting Started with the App!
 
 Launch the app with the icon placed on your home screen by the installer. You will be presented with the home screen:
-![alt text](inst/procImg/appScreen.PNG) <br />
+![alt text](procImg/appScreen.PNG) <br />
 Looking on the Left hand side you will se the control panel.
 Depending on the process needed, there are 4 different input types to chose from:<br />
 __Rdata:__ Loads a previously saved catalogue<br />
@@ -15,7 +15,7 @@ We will walk through a hypothetical season to demonstrate these functionalities.
 ## Preprocessing Raw Field Images
 
 By selecting Field as the Input Type you will be presented with the folowing panel:
-![alt text](inst/procImg/croppingMode.PNG) <br />
+![alt text](procImg/croppingMode.PNG) <br />
 The __Crop__ button begins the process and iterates through all images in the location typed into in the __Query Directory__ box. A progress bar will appear in the lower right.
 The app also iterates through sub directories within the Query Directory if any are present.<br />
 As each image is processed, the crops are saved in a new directory which duplicates the the structure of the Query Directory.<br />
@@ -120,7 +120,7 @@ The Rdata files are also used in the __Reference Image Directory__ box by provid
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the query directory against all individuals in the Reference directory. A progress bar will appear in the lower right corner.<br />
 When this process is complete, a table is shown below the two windows where fins can be displayed:<br />
-![alt text](inst/procImg/matchTable.PNG) <br />
+![alt text](procImg/matchTable.PNG) <br />
 Each row represents an individual image from the Query directory.<br />
 Each column representes a potential match from the Reference directory, ordered by proximity of match from left to right.<br />
 Cells from the table can be clicked to show the pair of images.<br />
@@ -134,20 +134,20 @@ The user selection is kept synchronized between all the Table tabs.<br />
 
 ## Clusters Tab
 This can be a convenient way of looking at how the neural network is grouping individuals. Do bear in mind that this view can be slow for large catalogs. Once images are loaded from either the Query directory, Reference directory, Or both; a dendrogram is rendered, showing an estimate of how individuals are clustered by the neural network as well as a visualization of the neural network output:
-![alt text](inst/procImg/clusterTab.PNG) <br />
+![alt text](procImg/clusterTab.PNG) <br />
 Each row represents an individual and the length of the branches of the dendrogram on the left, indicate the proximity of the match. Rows can be clicked on to render the individual represented by that row:
-![alt text](inst/procImg/clusterTabSelections.PNG) <br />
+![alt text](procImg/clusterTabSelections.PNG) <br />
 You can select multiple individuals by clicking and dragging accross a reion of the dendrogram, and single clicking on your selection to render windows for the individuals inside. Alternatively, you can double click your selection to zoom in on the specified region. This can make clicking on a specific individual easier.
-![alt text](inst/procImg/clusterSelection.PNG) <br />
+![alt text](procImg/clusterSelection.PNG) <br />
 In between selections of individuals, you can click the __lock__ chekcbox in the upper right corner of a window to keep it open for comparison.<br />
 
 ## Modifying
 Only images loaded in from the Query directory can be modified.<br />
 From either the Cluster or Matches tabs, a window showing a Query individual will have the following in its header:<br />
-![alt text](inst/procImg/imagePanel.PNG) <br />
+![alt text](procImg/imagePanel.PNG) <br />
 The upper most box simply shows the name of the image.<br />
 Below that is the ID assigned to the individual. This can be modified by clicking the __Change__ button. Once clicked, the ID can be modified: <br />
-![alt text](inst/procImg/changeID.PNG) <br />
+![alt text](procImg/changeID.PNG) <br />
 You can type in the new ID and click __Set__ to assign it or leave it blank and click __Set__ to leave the ID unchanged.<br />
 The __Trace__ checkbox shows or hides the region of interest the network is using to identify the fin.<br />
 By clicking the __Fix__ button, you can click the tip of the fin and the bottom of the trailing edge to redirect the networks attention.<br />
@@ -157,7 +157,7 @@ __Dont forget to Save if you want the Rdata file to remember the changes you mak
 # Label
 ## Assigns id to image from csv
 By selecting Label as the Input Type you will be presented with a browser button which lets you select a csv:<br />
-![alt text](inst/procImg/labelMode.PNG) <br />
+![alt text](procImg/labelMode.PNG) <br />
 If you already have assigned id's to images from another source, finFindR can be made to use these labels via a csv. This csv file must contain at least two columns:<br />
   Image: The name of the image file, such as fin.JPG<br />
   CatalogID: The desired id to be associated with the Image<br />
