@@ -1,0 +1,37 @@
+# finFindR
+finFindR is an R and c++ based library for doing photo recognition on dolphins.
+
+Currently, the finFindR app is in beta which you can download using the link to the setup  file bellow.
+
+The App provides an interface to the core library functionality, Including automated image cropping, image tracing and catalogue matching using a tripletLoss network trained in mxnet.<br />
+
+__App Download link:__<br />
+https://github.com/haimeh/finFindR/releases
+<br /><br />
+
+## Overall Process
+
+Raw images collected in the field are prepped for cataloging in two steps.
+A neural network isolates fins from the image and selects a buffered region that surrounds each contiguous region of activation <br />
+![alt text](inst/procImg/rawFieldFin.PNG)
+![alt text](inst/procImg/finHighlighted.PNG) <br />
+Each selection is then cropped and saved <br />
+![alt text](inst/procImg/crop.PNG) <br /><br />
+
+Once the image is cropped it is prepared for matching by further cropping the image to isolate the trailing edge. <br />
+The matching process begins with an edge tracing algorithm programmed in finFindR which, 
+from the crop, the enhanced canny-edges(white) are calculated and the optimal-trace(red) is extracted. <br />
+![alt text](inst/procImg/cannyEnhanced.PNG)<br /><br />
+
+This optimal path is used as a guide to extract the input for the neural network.
+The input takes the form of 300 samples from along the optimal path.
+Each sample consists of a ring around the sample position where the ring is composed of 16 subsamples of the image values. <br />
+![alt text](inst/procImg/chromaTrace.PNG) <br />
+These measurements quantify overall shape and details such as knicks.<br /><br />
+
+The matching algorithm consisted of a deep convolutional neural network
+based on the ResNet architecture, which generates a large-margin nearest neighbor metric. The
+network was trained using a k-neighbors soft-triplet loss objective.
+The neural network defines a mapping from the raw input data to an embedding where the distances between instances of a given individual are closer to each other than to instances of other individuals. The nearest neighbor metric produced by the neural network discriminates and
+matches dorsal fins by computing a distance on the embedding from the characteristics of one fin to characteristics of other fins. Shorter distances represent fin pairs with similar nick and notch characteristics, and therefore express putative matches.
+<br /><br />
