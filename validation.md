@@ -1,4 +1,4 @@
-# Holdout Evaluations
+# Survey Evaluations
 
 #### Barataria Bay September:
 - 95.75% top 1 accuracy (383/400) <br />
