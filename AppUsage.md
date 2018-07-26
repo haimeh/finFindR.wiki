@@ -10,14 +10,14 @@ Depending on the process needed, there are 4 different input types to chose from
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Labels processed images via csv (generated in finBase)<br />
 <br />
 There are also two features important to saving the session in Rdata:<br />
-- [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) 
-- [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) 
+- [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) Save newly traced images or changes to old ones<br />
+- [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) Merge references <br />
 <br />
 
 # Comparing Fins
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the query directory against all individuals in the Reference directory. A progress bar will appear in the lower right corner.<br />
-When this process is complete, a table is shown below the two windows where fins can be displayed:<br />
+When this process is complete, a table is shown below the two windows where fins can be displayed.<br />
 Cells from the table are clicked to show the pair of images.<br />
 ![alt text](procImg/matchTable.PNG) <br />
 Each row represents an individual image from the Query directory.<br />
