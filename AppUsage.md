@@ -9,7 +9,8 @@ Depending on the process needed, there are 4 different input types to chose from
 - [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Labels processed images via csv (generated in finBase)<br />
 <br />
-There are also two features important to saving the session in Rdata:<br />
+There are also two features important to saving the session in Rdata:
+
 - [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) Save newly traced images or changes to old ones<br />
 - [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) Merge references <br />
 <br />
