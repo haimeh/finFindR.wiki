@@ -8,7 +8,7 @@ When you begin, a progress bar will appear in the lower right.<br />
 Typicaly, the process runs at about 1 image every 2 seconds.<br />
 <br />
 ## Remember to Save!
-When complete, save via the __Save Session Rdata__ button in the top left.<br />
+When complete, save via the [__Save Session Rdata__](https://github.com/haimeh/finFindR/wiki/saveSession) button in the top left.<br />
 This will add a file named __finFindR.Rdata__ as bellow. A popup will indicate when the save is complete.
 <br />
 ```bash
