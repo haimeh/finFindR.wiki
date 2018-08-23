@@ -21,7 +21,7 @@ As you work with and view individual query images in either the Matches or Clust
 
 # Comparing Fins
 ## Matches Tab
-When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the query directory against all individuals in the Reference directory. A progress bar will appear in the lower right corner.<br />
+When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the Query Directory against all individuals in the Reference Directory. A progress bar will appear in the lower right corner.<br />
 When this process is complete, a table is shown below the two windows where fins can be displayed.<br />
 Cells from the table are clicked to show the pair of images.<br />
 ![alt text](procImg/matchTable.PNG) <br />
