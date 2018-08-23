@@ -6,8 +6,9 @@ https://github.com/haimeh/finFindR/releases
 __App Instructions:__<br />
 https://github.com/haimeh/finFindR/wiki/AppUsage
 <br /><br />
-
-[Validation Results](https://github.com/haimeh/finFindR/wiki/validation)<br />
+__Validation Results:__<br />
+https://github.com/haimeh/finFindR/wiki/validation
+<br /><br />
 ## Overall Process
 
 Raw images collected in the field are prepped for cataloging in two steps.
