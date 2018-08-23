@@ -9,10 +9,14 @@ Depending on the process needed, there are 4 different input types to chose from
 - [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Applies labels to traced images via csv<br />
 <br />
-There are also two features important to saving the session in Rdata:
 
+There are also two features important to saving the session in Rdata:
 - [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) Save newly traced images or changes to old ones<br />
 - [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) Merge references <br />
+<br />
+
+As you work with and view query images in either the Matches or Clusters tabs, you may wish to edit the data for images individualy:<br />
+- [Modify:](https://github.com/haimeh/finFindR/wiki/Modifying-Data) Assign a label or adjust the trace of the trailing edge<br />
 <br />
 
 # Comparing Fins
@@ -41,16 +45,3 @@ Each row represents an individual and the length of the branches of the dendrogr
 You can select multiple individuals by clicking and dragging accross a reion of the dendrogram, and single clicking on your selection to render windows for the individuals inside. Alternatively, you can double click your selection to zoom in on the specified region. This can make clicking on a specific individual easier.
 ![alt text](procImg/clusterSelection.PNG) <br />
 In between selections of individuals, you can click the __lock__ chekcbox in the upper right corner of a window to keep it open for comparison.<br />
-
-## Modifying
-Only images loaded in from the Query directory can be modified.<br />
-From either the Cluster or Matches tabs, a window showing a Query individual will have the following in its header:<br />
-![alt text](procImg/imagePanel.PNG) <br />
-The upper most box simply shows the name of the image.<br />
-Below that is the ID assigned to the individual. This can be modified by clicking the __Change__ button. Once clicked, the ID can be modified: <br />
-![alt text](procImg/changeID.PNG) <br />
-You can type in the new ID and click __Set__ to assign it or leave it blank and click __Set__ to leave the ID unchanged.<br />
-The __Trace__ checkbox shows or hides the region of interest the network is using to identify the fin.<br />
-By clicking the __Fix__ button, you can click the tip of the fin and the bottom of the trailing edge to redirect the networks attention.<br />
-__Remove__ removes the image from the session data.<br /><br />
-__Dont forget to Save if you want the Rdata file to remember the changes you make to the session data__
