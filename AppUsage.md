@@ -16,7 +16,7 @@ There are also two features important to saving the session in Rdata:
 <br />
 
 As you work with and view individual query images in either the Matches or Clusters tabs, you may edit the data associated with a given image:<br />
-- [Modify:](https://github.com/haimeh/finFindR/wiki/Modifying-Data) Assign a label or adjust the trace of the trailing edge<br />
+- [Modifying Data:](https://github.com/haimeh/finFindR/wiki/Modifying-Data) How to assign a label or adjust the trace of the trailing edge<br />
 <br />
 
 # Comparing Fins
