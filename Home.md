@@ -1,4 +1,5 @@
 # finFindR
+‘finFindR’, is an R package that identifies wild dolphins using photographs of the nicks and notches on their dorsal fins. These routines allow researchers to compare characteristics in their dolphin photographs with those in a catalog of known individuals.  'finFindR' is inspired by Google's 'facenet' and can relieve researchers from the task of cropping images from the field, sorting, matching and discarding unusable images by hand, a major bottleneck for many studies.  The deep convolutional network in finFindR can sort a catalog of 10,000 images in seconds, a task that takes humans hours or even days.  'finFindR' is a collaboration between the National Marine Mammal Foundation (NMMF) and Western EcoSystems Technology (WEST).  It is open-source and freely usable by anyone.
 
 __App Download link:__<br />
 https://github.com/haimeh/finFindR/releases
