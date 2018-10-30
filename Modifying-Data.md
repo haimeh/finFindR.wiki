@@ -1,7 +1,7 @@
 ## Modifying
 Only images loaded in from the Query directory can be modified.<br />
 From either the Cluster or Matches tabs, a window showing a Query individual will have the following in its header:<br />
-![alt text](procImg/imagePanel.PNG) <br />
+![alt text](procImg/modPanel.PNG) <br />
 The upper most box simply shows the name of the image.<br />
 Below that is the ID assigned to the individual. This can be modified by clicking the __Change__ button. Once clicked, the ID can be modified: <br />
 ![alt text](procImg/changeID.PNG) <br />
