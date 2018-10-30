@@ -24,10 +24,10 @@ As you work with and view individual query images in either the Matches or Clust
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the Query Directory against all individuals in the Reference Directory. A progress bar will appear in the lower right corner.<br />
 When this process is complete, a table is shown below the two windows where fins can be displayed.<br />
-Cells from the table are clicked to show the pair of images.<br />
+Cells from the table are clicked to show a pair of images.<br />
 ![alt text](procImg/matchTable.PNG) <br />
-Each row represents an individual image from the Query directory.<br />
-Each column representes a potential match from the Reference directory, ordered by proximity of match from left to right.
+Each row represents an individual image from the Query directory, shown on the left.<br />
+Each column representes a potential match from the Reference directory, shown on the right. Columns are ordered by proximity of match from left to right.
 <br /><br />
 
 The __Rank__ selection, lets you chose how many potential matches you want to see in the table. This will also be the number of columns saved in csv generated from the __Download__ button at the bottom of the table:<br />
