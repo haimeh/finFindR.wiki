@@ -1,6 +1,6 @@
 ## Getting Started with the App!
 
-Launch the app with the icon placed on your home screen by the installer. You will be presented with the home screen:
+Launch the app with the icon placed on your desktop by the installer. You will be presented with the home screen:
 ![alt text](procImg/appScreen.PNG) <br />
 Looking on the Left hand side you will see the control panel.
 Depending on the process needed, there are 5 different behaviors to chose from:<br />
