@@ -1,7 +1,8 @@
 
 # Image
 ## Cataloguing New Images
-By selecting Image as the Input Type you will be presented the __Trace Fin__ button which begins the cataloging process.<br />
+By selecting Image as the Input Type you will be presented the __Trace Fin__ button which begins the cataloging process:<br />
+![alt text](procImg/imagePanel.PNG) <br />
 This is when the tracing of the back edge takes place as well as running the neural net to generate the hash used for matching against other individuals.<br />
 In the __Query Directory__ box, provide a path containing some cropped images; such as "12_09_14_finFindR-Crops\S1_07-13-15\101EOS1D" from the above example.
 When you begin, a progress bar will appear in the lower right.<br />
