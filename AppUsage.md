@@ -39,7 +39,7 @@ The table offers 3 ways the data can be viewed.<br />
 The user selection is kept synchronized between all the Table tabs.<br />
 
 ## Clusters Tab
-This can be a convenient way of looking at how the neural network is grouping individuals without requiring a completed reference catalogue. Once images are loaded from either the Query directory, Reference directory (Or both), a table is populated, indexed via an estimate of how individuals are clustered by the neural network as well as a visualization of the neural network output.
+This can be a convenient way of looking at how the neural network is grouping individuals without requiring a completed reference catalogue. Once images are loaded from either the Query directory, Reference directory (Or both), a table is populated, indexed via an estimate of how individuals are clustered by the neural network as well as a visualization of the neural network output.<br />
 Each row represents an individual. Rows can be clicked on to render the individual represented by that row:
 ![alt text](procImg/clusterTabSelections.PNG) <br />
 You can select multiple individuals by clicking up to 4 rows to render fins in 4 windows.
