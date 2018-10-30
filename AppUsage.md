@@ -8,7 +8,7 @@ Depending on the process needed, there are 5 different input types to chose from
 - [Image:](https://github.com/haimeh/finFindR/wiki/Image) Begins processing a new catalogue from a directory of cropped images<br />
 - [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Applies labels to traced images via csv<br />
-- [Rename:](https://github.com/haimeh/finFindR/wiki/Rename) Assigns new names via csv<br />
+- [Rename:](https://github.com/haimeh/finFindR/wiki/Rename) Assigns new image names via csv<br />
 <br />
 
 There are also two features important to saving the session in Rdata:
