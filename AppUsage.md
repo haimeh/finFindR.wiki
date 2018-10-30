@@ -3,15 +3,16 @@
 Launch the app with the icon placed on your home screen by the installer. You will be presented with the home screen:
 ![alt text](procImg/appScreen.PNG) <br />
 Looking on the Left hand side you will see the control panel.
-Depending on the process needed, there are 4 different input types to chose from:<br />
+Depending on the process needed, there are 5 different input types to chose from:<br />
 - [Rdata:](https://github.com/haimeh/finFindR/wiki/Rdata) Loads a previously saved catalogue<br />
 - [Image:](https://github.com/haimeh/finFindR/wiki/Image) Begins processing a new catalogue from a directory of cropped images<br />
 - [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
 - [Label:](https://github.com/haimeh/finFindR/wiki/Label) Applies labels to traced images via csv<br />
+- [Rename:](https://github.com/haimeh/finFindR/wiki/Rename) Assigns new names via csv<br />
 <br />
 
 There are also two features important to saving the session in Rdata:
-- [Save Session Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) Save newly traced images or changes to old ones<br />
+- [Save Query Rdata:](https://github.com/haimeh/finFindR/wiki/saveSession) Save newly traced images or changes to old ones<br />
 - [Concatenate Reference Rdata:](https://github.com/haimeh/finFindR/wiki/concatRefData) Merge references <br />
 <br />
 
@@ -38,10 +39,10 @@ The table offers 3 ways the data can be viewed.<br />
 The user selection is kept synchronized between all the Table tabs.<br />
 
 ## Clusters Tab
-This can be a convenient way of looking at how the neural network is grouping individuals. Do bear in mind that this view can be slow for large catalogs. Once images are loaded from either the Query directory, Reference directory, Or both; a dendrogram is rendered, showing an estimate of how individuals are clustered by the neural network as well as a visualization of the neural network output:
-![alt text](procImg/clusterTab.PNG) <br />
-Each row represents an individual and the length of the branches of the dendrogram on the left, indicate the proximity of the match. Rows can be clicked on to render the individual represented by that row:
+This can be a convenient way of looking at how the neural network is grouping individuals. Do bear in mind that this view can be slow for large catalogs. Once images are loaded from either the Query directory, Reference directory, Or both a table is populated, showing an estimate of how individuals are clustered by the neural network as well as a visualization of the neural network output.
+Each row represents an individual. Rows can be clicked on to render the individual represented by that row:
 ![alt text](procImg/clusterTabSelections.PNG) <br />
-You can select multiple individuals by clicking and dragging accross a reion of the dendrogram, and single clicking on your selection to render windows for the individuals inside. Alternatively, you can double click your selection to zoom in on the specified region. This can make clicking on a specific individual easier.
-![alt text](procImg/clusterSelection.PNG) <br />
+You can select multiple individuals by clicking up to 4 rows to render fins in 4 windows.
 In between selections of individuals, you can click the __lock__ chekcbox in the upper right corner of a window to keep it open for comparison.<br />
+You can close a selection either by clicking the row again, or using the __close__ button in the top right corner of a fin window.<br />
+Use the search bar to subset by contents of the row names.
