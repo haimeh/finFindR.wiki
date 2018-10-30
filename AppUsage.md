@@ -3,7 +3,7 @@
 Launch the app with the icon placed on your home screen by the installer. You will be presented with the home screen:
 ![alt text](procImg/appScreen.PNG) <br />
 Looking on the Left hand side you will see the control panel.
-Depending on the process needed, there are 5 different input types to chose from:<br />
+Depending on the process needed, there are 5 different behaviors to chose from:<br />
 - [Rdata:](https://github.com/haimeh/finFindR/wiki/Rdata) Loads a previously saved catalogue<br />
 - [Image:](https://github.com/haimeh/finFindR/wiki/Image) Begins processing a new catalogue from a directory of cropped images<br />
 - [Field:](https://github.com/haimeh/finFindR/wiki/Field) Preprocesses raw field images by cropping<br />
