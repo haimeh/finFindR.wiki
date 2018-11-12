@@ -22,7 +22,7 @@ As you work with and view individual query images in either the Matches or Clust
 
 # Processing your first catalogue
 To begin, provide a __Query Directory__ containing the images you wish to perform matching with.
-Select [Image](https://github.com/haimeh/finFindR/wiki/Image) and click the __Trace Fins__ button.
+Select the [Image](https://github.com/haimeh/finFindR/wiki/Image) input type and click the __Trace Fins__ button.
 finFindR will begin extracting discerning features from the trailing edge of the dorsal fin to use for matching. Once this is complete I recommend that you [Save Query Rdata](https://github.com/haimeh/finFindR/wiki/saveSession).<br />
 This process is only done once for each catalogue, afterwhich you would instead load a previously processed image directory using [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata).
 <br /><br />
