@@ -37,7 +37,7 @@ ie. a directory of images with a finFindR.Rdata file saved.
 Once you have [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) completed for different catalogues 
 (meaning, using [Image](https://github.com/haimeh/finFindR/wiki/Image) on each and [Saving](https://github.com/haimeh/finFindR/wiki/saveSession))
 you can provide one directory to the __Query Directory__ and click __Load Rdata__ then provide the other directory to __Reference Directory__ and click __Append Rdata__.
-finFindR will begin the comparrison (see __Matches Tab__ below).
+finFindR will begin the comparrison (see __Matches Tab__ below).<br />
 
 # Comparing Fins
 ## Matches Tab
