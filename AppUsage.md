@@ -27,7 +27,7 @@ finFindR will begin extracting discerning features from the trailing edge of the
 This process is only done once for each catalogue, afterwhich you would instead load a previously processed image directory using [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata).
 <br /><br />
 
-You can now use the __Clusters Tab__(see below) to see an estimate of which fins are likely matches. <br />
+You can now use the __Clusters Tab__(see below) to see an estimate of which images share similar dorsal fin features. <br />
 You may consider reviewing some of the traces (see [Modifying Data](https://github.com/haimeh/finFindR/wiki/Modifying-Data))
 in order to make sure that the traces all appear along the trailing edge of the fin (finFindR works best with close cropps of the dorsal fin). 
 <br /> <br />
