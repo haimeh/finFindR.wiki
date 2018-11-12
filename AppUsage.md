@@ -20,6 +20,25 @@ As you work with and view individual query images in either the Matches or Clust
 - [Modifying Data:](https://github.com/haimeh/finFindR/wiki/Modifying-Data) How to assign a label or adjust the trace of the trailing edge<br />
 <br />
 
+# Processing your first catalogue
+To begin, provide a __Query Directory__ containing the images you wish to perform matching with.
+Select [Image](https://github.com/haimeh/finFindR/wiki/Image) and click the __Trace Fins__ button.
+finFindR will begin extracting discerning features from the trailing edge of the dorsal fin to use for matching.
+Once this is complete I recommend that you [Save Query Rdata](https://github.com/haimeh/finFindR/wiki/saveSession). 
+<br /><br />
+
+You can now use the __Clusters Tab__(see below) to see an estimate of which fins are likely matches. <br />
+You may consider reviewing some of the traces: [Modifying Data](https://github.com/haimeh/finFindR/wiki/Modifying-Data) 
+in order to make sure that the traces all appear along the trailing edge of the fin (finFindR works best will close cropps of the dorsal fin). 
+<br /> <br />
+
+To get more precice match information, you will need to provide a __Reference Directory__ of previously processed images,
+ie. a directory of images with a finFindR.Rdata file saved.
+Once you have [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) completed for different catalogues 
+(meaning, using [Image](https://github.com/haimeh/finFindR/wiki/Image) on each and [Saving](https://github.com/haimeh/finFindR/wiki/saveSession))
+you can provide one directory to the __Query Directory__ and click __Load Rdata__ then provide the other directory to __Reference Directory__ and click __Append Rdata__ 
+finFindR will begin the comparrison (see __Clusters Tab__ bellow).
+
 # Comparing Fins
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the Query Directory against all individuals in the Reference Directory. A progress bar will appear in the lower right corner.<br />
