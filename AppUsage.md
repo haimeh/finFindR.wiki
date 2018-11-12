@@ -29,7 +29,7 @@ This process is only done once for each catalogue, afterwhich you would instead 
 
 You can now use the __Clusters Tab__(see below) to see an estimate of which fins are likely matches. <br />
 You may consider reviewing some of the traces (see [Modifying Data](https://github.com/haimeh/finFindR/wiki/Modifying-Data))
-in order to make sure that the traces all appear along the trailing edge of the fin (finFindR works best will close cropps of the dorsal fin). 
+in order to make sure that the traces all appear along the trailing edge of the fin (finFindR works best with close cropps of the dorsal fin). 
 <br /> <br />
 
 To get more precise match information, you will need to provide a __Reference Directory__ of previously processed images,
