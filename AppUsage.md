@@ -29,7 +29,7 @@ This process is only done once for each catalogue, afterwhich you would instead 
 
 Once the fin tracing is complete(or you load a saved catalogue) you can use the __Clusters Tab__(see below) to see an estimate of which images share similar dorsal fin features. <br />
 You may consider reviewing some of the traces (see [Modifying Data](https://github.com/haimeh/finFindR/wiki/Modifying-Data))
-in order to make sure that the traces all appear along the trailing edge of the fin (finFindR works best with close cropps of the dorsal fin). 
+in order to make sure that the traces all appear along the TRAILING edge of the fin (finFindR works best with close cropps of the dorsal fin). 
 <br /> <br />
 
 To get more precise match information, you will need to provide a __Reference Directory__ of previously processed images,
