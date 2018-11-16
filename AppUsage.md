@@ -34,9 +34,9 @@ in order to make sure that the traces all appear along the trailing edge of the 
 
 To get more precise match information, you will need to provide a __Reference Directory__ of previously processed images,
 ie. a directory of images with a finFindR.Rdata file saved.
-Once you have [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) completed for different catalogues 
+Once you have [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) completed for multiple catalogues 
 (meaning, you already used [Image](https://github.com/haimeh/finFindR/wiki/Image) on each and [saved](https://github.com/haimeh/finFindR/wiki/saveSession))
-you start by selecting [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) as the input type then you can provide one directory to the __Query Directory__ and click __Load Rdata__ then provide the other directory to __Reference Directory__ and click __Append Rdata__.
+you start by selecting [Rdata](https://github.com/haimeh/finFindR/wiki/Rdata) as the input type then you provide one directory to the __Query Directory__ and click __Load Rdata__ then provide another directory to __Reference Directory__ and click __Append Rdata__.
 finFindR will begin the comparrison (see __Matches Tab__ below).<br />
 
 # Comparing Fins
