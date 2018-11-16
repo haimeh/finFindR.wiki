@@ -42,7 +42,7 @@ finFindR will begin the comparrison (see __Matches Tab__ below).<br />
 # Comparing Fins
 ## Matches Tab
 When you have data loaded into both the Query and Reference boxes, the app will compare each individual in the Query Directory against all individuals in the Reference Directory. A progress bar will appear in the lower right corner.<br />
-When this process is complete, a table is shown below the two windows where fins can be displayed.<br />
+When this process is complete, and after a short pause, a table is shown below the two windows where fins can be displayed.<br />
 Cells from the table are clicked to show a pair of images.<br />
 ![alt text](procImg/matchTable.PNG) <br />
 Each row represents an individual image from the Query directory, shown on the left.<br />
